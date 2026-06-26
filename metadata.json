@@ -1,0 +1,6 @@
+{
+  "name": "Chatter",
+  "description": "Mini chat app with Google sign in, group chats, and file sharing",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
